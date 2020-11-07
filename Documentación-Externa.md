@@ -49,41 +49,26 @@ Cuenta con un nodo.
         next=null;
     }
 
-    /**
-     * Método del constructor del Nodo con un dato
-     * @param data
-     */
     public NodoListasimple(T data){
         this.next=null;
         this.data=data;
     }
     
-    /**
-     * Método para obtener el dato almacenado en el Nodo
-     * @return
-     */
     public T getData(){
         return this.data;
 
     }
     
-    /**
-     * Método para establecer el nodo siguiente
-     * @param Next
-     */
     public void setNext(NodoListasimple<T> Next){
         this.next= Next;
 
     }
 
-    @Override
+
     public void setData(T data) {
         this.data = data;
     }
 
-    /**
-     * @return next
-     */
     @Override
     public NodoListasimple<T> getNext() {
         return next;
@@ -100,9 +85,9 @@ Creamos una Lista simple, que es un conjunto de nodos colocados en 2 direcciones
 
 
     public class NodoListadoble<T> extends Nodo<T>{
-    private T data;    
-    private Nodo<T> next;
-    private Nodo<T> previus;
+        private T data;    
+        private Nodo<T> next;
+        private Nodo<T> previus;
     }`
 
 
@@ -138,4 +123,22 @@ Creamos una Lista simple, que es un conjunto de nodos colocados en 2 direcciones
         
     }`
 
-    
+## Lista Circular Doble Enlazada    
+Creamos una Lista simple, que es un conjunto de nodos colocados en 2 direcciones o sea cada nodo hace referencia al nodo siguiente y al anterior pudiendo recorrerla en ambas direcciones, solo cuenta con head, además el último nudo apunta hacia el primero y el primero apunta en .previus al ultimo en el proyecto de utiliza para guardar la mano de cartas.
+
+### Nodo Lista Circular Doble
+public class ListaCircularDoble<T> {
+    private NodoListadoble<T> head;
+    private NodoListadoble<T> tail;
+    private int len;
+
+    public ListaCircularDoble() {
+        this.head = null;
+        this.tail= null;
+        this.len = 0;
+    }
+    private void configure(){
+        this.tail.setNext(head);
+        this.head.setPrevius(tail);
+    }
+}`

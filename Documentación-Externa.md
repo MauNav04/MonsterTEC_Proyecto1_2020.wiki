@@ -110,49 +110,52 @@ Cuenta con un nodo.
         return null;
     }`
 
-### AddFirst
-`public void addFirst(T dato){
 
+## Lista Doble Enlazada
+
+Creamos una Lista simple, que es un conjunto de nodos colocados en 2 direcciones o sea cada nodo hace referencia al nodo siguiente y al anterior pudiendo recorrerla en ambas direcciones, solo cuenta con head, en el proyecto de utiliza para guardar el historial
+
+### Nodo Lista Doble
+Cuenta con un nodo.
+
+`public class NodoListadoble<T> extends Nodo<T>{
+    private T data;    
+    private Nodo<T> next;
+    private Nodo<T> previus;
+    }`
+
+
+### Método para insertar nodo al principio
+  `  public void addFirst(T dato){
         if (this.head==null){
+            NodoListadoble<T> Temp = new NodoListadoble<>(dato); 
+            this.head = Temp;
+            this.tail = Temp;
 
-            this.head= new NodoListasimple<>(dato);
         }
-
         else{
-
-            NodoListasimple<T> temp= this.head;
-            this.head= new NodoListasimple<>(dato);
+            NodoListadoble<T> temp= this.head;
+            this.head= new NodoListadoble<>(dato);
             this.head.setNext(temp);
+            temp.setPrevius(this.head);
         }
-
         len++;
     }`
-
-### Remove
-`public void remove(int pos){
-
-        if (pos==0){
-
-            removeFirst();
+### Método para insertar nodo al final
+    public void addLast(T dato){
+        if (this.head==null){
+            this.addFirst(dato);
+          
         }
-
-        if (pos>len){
-
-            System.out.println("indice inexistente");
-            return;
+        else{
+            NodoListadoble<T> temp =this.tail;
+            this.tail= new NodoListadoble<>(dato);
+            this.tail.setPrevius(temp);
+            temp.setNext(this.tail);
+                     
         }
-
-        int cont=1;
-        NodoListasimple<T> aux=this.head;
-        while (cont<pos){
-
-            cont++;
-            aux= aux.getNext();
-        }
-
-        if (aux.getNext().getNext() == null){
-            aux.setNext(null);
-        }
-
-        len--;
+        len++;
+        
     }`
+
+    

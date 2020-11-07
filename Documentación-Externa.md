@@ -127,6 +127,7 @@ Creamos una Lista simple, que es un conjunto de nodos colocados en 2 direcciones
 Creamos una Lista simple, que es un conjunto de nodos colocados en 2 direcciones o sea cada nodo hace referencia al nodo siguiente y al anterior pudiendo recorrerla en ambas direcciones, solo cuenta con head, además el último nudo apunta hacia el primero y el primero apunta en .previus al ultimo en el proyecto de utiliza para guardar la mano de cartas.
 
 ### Nodo Lista Circular Doble
+`
 public class ListaCircularDoble<T> {
     private NodoListadoble<T> head;
     private NodoListadoble<T> tail;
@@ -142,3 +143,37 @@ public class ListaCircularDoble<T> {
         this.head.setPrevius(tail);
     }
 }`
+
+
+### Remove metod
+    public void remove(int pos){
+        if (pos==0){
+            this.removeFirst();
+        }
+        else if(pos==len-1){
+            this.removeLast();
+        }
+       
+        else if (pos>=len){
+            System.out.println("indice inexistente");
+        }
+        else if (pos<(this.getLen())/2 ){
+            NodoListadoble<T> aux=this.head;
+            for (int cont=0;cont<pos; cont++){              
+                aux= (NodoListadoble<T>) aux.getNext();
+            }
+            aux.getPrevius().setNext(aux.getNext());
+            aux.getNext().setPrevius(aux.getPrevius());
+            len--;
+        }
+        else if(pos>(this.getLen())/2 ){
+          NodoListadoble<T> aux=this.head;  
+          for (int cont=len-1;cont>pos; cont--){              
+               aux= (NodoListadoble<T>) aux.getPrevius();
+          }
+          aux.getPrevius().setNext(aux.getNext());
+          aux.getNext().setPrevius(aux.getPrevius());
+          len--; 
+        }configure();
+    } ` 
+

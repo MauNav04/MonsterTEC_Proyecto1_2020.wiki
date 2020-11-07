@@ -52,7 +52,7 @@ Se comprendió bien el formato de un JSON como Java Script Object, y la correcta
 Usar direccionamiento interno desde los archivos del programa y no desde los del ordenador ya que no correrá en cualquier ordenador.
 
 ### Creación de constructores para clase Message (Lección aprendida)
-
+Se entendió y se logró poner en práctica el concepto de overload dentro de la clase Message.
 
 
 

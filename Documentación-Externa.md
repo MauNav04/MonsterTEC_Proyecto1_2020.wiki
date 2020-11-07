@@ -126,12 +126,12 @@ Cuenta con un nodo.
 
 
 ### Método para insertar nodo al principio
-  `  public void addFirst(T dato){
+  `  
+public void addFirst(T dato){
         if (this.head==null){
             NodoListadoble<T> Temp = new NodoListadoble<>(dato); 
             this.head = Temp;
             this.tail = Temp;
-
         }
         else{
             NodoListadoble<T> temp= this.head;

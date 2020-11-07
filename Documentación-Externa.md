@@ -12,7 +12,7 @@
 ### Estudiantes:
 
 * Jafet Dixon Solano
-* Mauro Navarro
+* Mauro Navarro Obando
 
 ### WORKING PROGRESS
 

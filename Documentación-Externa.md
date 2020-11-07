@@ -91,34 +91,15 @@ Cuenta con un nodo.
     
 }`
 
-### GetNodo
-`public NodoListasimple<T> getNodo(int pos){
-
-        NodoListasimple<T> aux=this.head;
-        int cont=0;
-        while(aux!=null){
-
-            if(cont==pos){
-
-                return aux;
-            }
-
-            aux=aux.getNext();
-            cont++;
-        }
-
-        return null;
-    }`
-
-
 ## Lista Doble Enlazada
 
 Creamos una Lista simple, que es un conjunto de nodos colocados en 2 direcciones o sea cada nodo hace referencia al nodo siguiente y al anterior pudiendo recorrerla en ambas direcciones, solo cuenta con head, en el proyecto de utiliza para guardar el historial
 
 ### Nodo Lista Doble
-Cuenta con un nodo.
+` Cuenta con un nodo.
 
-`public class NodoListadoble<T> extends Nodo<T>{
+
+    public class NodoListadoble<T> extends Nodo<T>{
     private T data;    
     private Nodo<T> next;
     private Nodo<T> previus;

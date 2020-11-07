@@ -32,7 +32,7 @@ El juego debe ser ejecutado en un server y controlado por los jugadores de maner
 
 ## Lista Simple
 
-Creamos una Lista simple, que es un conjunto de nodos colocados en una solo dirección, por lo tanto solo cuenta con head, y funciona como pila o sea, primero que entra, ultimo que sale. Se uso para varias funciones, ya que funcionan como arrays.
+Creamos una Lista simple, que es un conjunto de nodos colocados en una solo dirección, por lo tanto solo cuenta con head. Se uso para varias funciones, ya que funcionan como arrays.
 
 ### Nodo
 Cuenta con un nodo.
@@ -177,3 +177,6 @@ public class ListaCircularDoble<T> {
         }configure();
     } ` 
 
+## Pila
+
+Creamos una estructura de datos cuyo 

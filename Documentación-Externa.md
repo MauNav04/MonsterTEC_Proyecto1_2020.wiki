@@ -179,4 +179,42 @@ public class ListaCircularDoble<T> {
 
 ## Pila
 
-Creamos una estructura de datos cuyo 
+Creamos una estructura de datos cuya Caracteristicas sea que el último elemento en entrar es el primero en salir, no se puede acceder a los demás elementos solo al último que se ingresó a menos que ese elemento sea eliminado de la pila y ahora el penultimo esté disponible y así sucesivamente.
+
+###Implementación Pila
+`
+public class Pila_stack<T>{
+    private NodoListasimple<T> head;
+
+    public Pila_stack(NodoListasimple<T> head) {
+        this.head = head;
+    }
+    
+    public Pila_stack() {
+        this.head = null;
+    }
+
+    public NodoListasimple<T> peek() {
+        return head;
+    }
+
+    public void push(T dato) {
+        if (head==null){
+           this.head = new NodoListasimple<>(); 
+        }else{
+            NodoListasimple<T> aux= this.head;
+            this.head = new NodoListasimple<T>(dato);
+            this.head.setNext(aux);
+        }
+
+    }
+    public NodoListasimple<T> pop() {
+      NodoListasimple<T> aux= this.head;
+      this.head=this.head.getNext();
+      return aux;
+    }
+    
+}`
+
+
+ 
